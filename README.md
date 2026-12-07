@@ -1,7 +1,7 @@
 # 🎣 Phishy? — NLP-Based Phishing Email Detection
 
 **Samsung Innovation Campus (SIC) — AI Course Capstone Project**
-**Author:** Richa Garg · CSE, Maharaja Agrasen Institute of Technology (MAIT), Delhi
+**Author:** Richa Garg, Rishabh Kanojia · CSE, Maharaja Agrasen Institute of Technology (MAIT), Delhi
 
 > Paste an email → get a 🔴 / 🟡 / 🟢 risk verdict and the warning signs behind it.
 
